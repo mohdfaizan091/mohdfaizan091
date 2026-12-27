@@ -12,17 +12,11 @@
 
 ---
 
-### `> whoami`
+<div align="center">
 
-```js
-const faizan = {
-  role: "Backend-leaning Full-Stack Developer",
-  education: "B.Tech CSE, AKTU (2027)",
-  focus: ["APIs", "Authentication", "System Design", "AI integration"],
-  experience: "Backend Developer Intern @ IAITO Infotech (2026)",
-  currently: "DSA + Backend Engineering",
-};
-```
+<img src="./whoami.svg" width="640" alt="Faizan: backend-leaning full-stack developer, B.Tech CSE AKTU 2027, backend intern at IAITO Infotech (2026)" />
+
+</div>
 
 ---
 
